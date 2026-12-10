@@ -24,3 +24,9 @@ IMPORTANT PRIVACY LIMITS
 - Anyone with access to the same browser profile/device may be able to access local files or browser data. Use a separate OS/browser profile and device lock for better privacy.
 - Back up the browser data before clearing site data or changing browsers.
 - Do not publish this as a secure multi-user website without a proper server-side authentication and database system.
+
+MOBILE UPDATE
+- Responsive compact navigation with horizontally scrollable months.
+- Touch-friendly controls and draggable photo/sticker placement.
+- Mobile-optimized writing page, achievement modal and password dialog.
+- Works on modern mobile browsers; use Add to Home Screen for an app-like shortcut.

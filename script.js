@@ -166,6 +166,8 @@ function renderPage(date){
   $("pageNumber").textContent=`NO. ${String(n).padStart(3,"0")} — ${y}`;
   $("archiveYear").textContent=y+" ARCHIVE";$("daysCount").textContent=total+" DAYS";$("topYear").textContent=y;
   $("yearSelect").value=y;document.querySelectorAll(".month-link").forEach((el,i)=>el.classList.toggle("active",i===m));
+  const activeMonth=document.querySelector(".month-link.active");
+  if(activeMonth && window.matchMedia("(max-width: 850px)").matches) activeMonth.scrollIntoView({block:"nearest",inline:"center",behavior:"smooth"});
   const e=getEntry(selectedDate);$("entryBody").value=e.body||"";renderItems(e.items||[]);
 }
 function initYears(){for(let y=2027;y<=Math.max(2045,new Date().getFullYear()+5);y++){const o=document.createElement("option");o.value=y;o.textContent=y;$("yearSelect").appendChild(o);} $("yearSelect").value=selectedDate.getFullYear();}

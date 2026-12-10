@@ -127,3 +127,131 @@ body{background:#fff4df;color:#654b3d}
 .achievement-status{font-size:10px}
 .achievement-category{font-size:12px}
 .achievement-summary{font-size:11px}
+
+
+/* =========================================================
+   MOBILE POLISH — responsive layout, touch-friendly controls
+   ========================================================= */
+html{min-width:320px;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{min-width:320px;overflow-x:hidden}
+button,select,input,textarea{-webkit-tap-highlight-color:transparent}
+button{touch-action:manipulation}
+.app-shell{min-height:100svh}
+.paper{isolation:isolate}
+.canvas-items{touch-action:pan-y}
+.placed-item{touch-action:none}
+.entry-body{min-height:420px;overflow-wrap:anywhere}
+.toolbar{row-gap:10px}
+.achievement-modal,.password-modal{overscroll-behavior:contain}
+.overlay{padding:clamp(12px,3vw,24px);padding-top:max(12px,env(safe-area-inset-top));padding-bottom:max(12px,env(safe-area-inset-bottom))}
+.toast{max-width:min(340px,calc(100vw - 32px));right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom))}
+
+@media (max-width:850px){
+  .app-shell{display:flex;flex-direction:column}
+  .sidebar{
+    position:relative;min-height:0;width:100%;
+    display:grid;grid-template-columns:minmax(0,1fr) auto;
+    align-items:center;gap:10px 12px;
+    padding:14px 18px 12px;
+    border-right:0;border-bottom:1px solid #ead8bf;
+  }
+  .brand{grid-column:1;grid-row:1;margin:0;min-width:0}
+  .brand-mark{width:38px;height:38px}
+  .sidebar>.side-label,.year-progress{display:none!important}
+  .year-select{
+    grid-column:2;grid-row:1;width:104px;max-width:none;
+    padding:9px 10px;font-size:14px;border-radius:8px;
+  }
+  .month-nav{
+    grid-column:1/-1;grid-row:2;
+    display:flex!important;gap:6px;overflow-x:auto;
+    padding:2px 0 5px;margin:0;
+    scrollbar-width:thin;scrollbar-color:#e3bd9d transparent;
+    -webkit-overflow-scrolling:touch;
+  }
+  .month-link{
+    flex:0 0 auto;white-space:nowrap;
+    padding:9px 11px;border-radius:7px;font-size:11px;
+  }
+  .month-link span{display:inline}
+  .side-action,.password-action,.logout-btn{
+    position:static!important;grid-row:3;
+    width:100%;min-width:0;margin:0;
+    padding:11px 9px;text-align:center;
+    border-radius:8px;font-size:10px;
+  }
+  .side-action{grid-column:1}
+  .password-action{grid-column:2}
+  .logout-btn{grid-column:1/-1}
+  .main-area{width:100%;min-width:0}
+  .topbar{height:56px;padding:0 18px}
+  .journal-wrap{width:min(100% - 36px,760px);margin:30px auto 36px}
+  .date-row{gap:12px;margin-bottom:22px}
+  .date-row h1{font-size:clamp(38px,7vw,56px)}
+  .date-row h1 small{font-size:10px}
+  .toolbar{gap:9px}
+  .sticker-control{flex:1 1 100%;order:3}
+  .drag-hint{margin-left:auto}
+  .paper{min-height:620px;padding:27px 26px 24px}
+  .daily-prompt{margin-top:22px;padding:14px 16px}
+  .daily-prompt p{font-size:19px}
+  .entry-body{min-height:430px;font-size:17px}
+  .achievement-modal{width:min(100%,720px);max-height:88svh;padding:25px 22px}
+}
+
+@media (max-width:520px){
+  .sidebar{padding:12px 13px 10px;gap:9px}
+  .brand{font-size:9px;gap:9px}
+  .brand-mark{width:34px;height:34px;font-size:19px}
+  .year-select{width:92px;padding:8px;font-size:13px}
+  .month-nav{margin-left:-2px;margin-right:-2px}
+  .month-link{font-size:10px;padding:8px 10px}
+  .side-action,.password-action,.logout-btn{font-size:9px;padding:10px 6px;letter-spacing:.5px}
+  .topbar{height:50px;padding:0 13px}
+  .topbar-label,.topbar-right{font-size:9px;letter-spacing:.5px}
+  .avatar{width:25px;height:25px}
+  .journal-wrap{width:calc(100% - 24px);margin:23px auto 28px}
+  .date-row{align-items:flex-end;margin-bottom:18px}
+  .date-row .eyebrow{font-size:9px;letter-spacing:.6px}
+  .date-row h1{font-size:clamp(32px,9vw,43px);line-height:1.08}
+  .date-row h1 small{display:block;margin:6px 0 0;font-size:9px}
+  .page-counter{font-size:9px;white-space:nowrap;padding-bottom:3px}
+  .page-counter strong{font-size:17px}
+  .toolbar{gap:8px;margin-bottom:10px}
+  .tool-btn{font-size:9px;padding:10px 11px}
+  .drag-hint{font-size:8px}
+  .sticker-control{gap:5px}
+  .tool-caption{flex-basis:100%;font-size:9px;margin:0 0 1px}
+  .sticker-btn{min-width:32px;height:32px;font-size:16px;border-radius:7px}
+  .paper{min-height:calc(100svh - 330px);padding:21px 17px 18px}
+  .paper-meta{font-size:8px;letter-spacing:.7px}
+  .daily-prompt{margin:20px 0 17px;padding:12px 13px}
+  .prompt-heading{font-size:9px;letter-spacing:.7px}
+  .daily-prompt p{font-size:17px;line-height:1.5}
+  .entry-body{min-height:clamp(300px,48svh,500px);margin-top:17px;font-size:16px;line-height:1.85}
+  .paper-footer{gap:8px;padding-top:13px;font-size:8px}
+  .save-btn{padding:12px 13px;font-size:9px;white-space:nowrap}
+  .day-navigation{gap:8px;margin-top:15px;font-size:8px}
+  .day-navigation button{font-size:8px;padding:8px 0}
+  .day-navigation span{display:none}
+  .achievement-modal{max-height:90svh;padding:22px 15px}
+  .modal-heading h2{font-size:27px}
+  .achievement-list{grid-template-columns:1fr;gap:8px}
+  .achievement-category{padding-top:15px}
+  .achievement-card{min-height:74px;padding:10px}
+  .achievement-info strong{font-size:16px}
+  .achievement-info small{font-size:12px}
+  .password-modal{padding:28px 20px;width:100%;max-height:90svh;overflow:auto}
+  .password-modal h2{font-size:25px}
+  .password-modal input{font-size:16px}
+}
+
+@media (max-width:360px){
+  .topbar-label{font-size:8px}
+  .topbar-right{font-size:8px}
+  .date-row h1{font-size:31px}
+  .page-counter strong{font-size:15px}
+  .sticker-btn{min-width:29px;height:30px}
+  .paper{padding-left:14px;padding-right:14px}
+  .side-action,.password-action,.logout-btn{font-size:8px}
+}
