@@ -1,0 +1,129 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap');
+:root{--bg:#fff4df;--panel:#fff9ed;--line:#ead6b9;--text:#654b3d;--muted:#9d7e69;--rose:#e9a17f;--rose2:#f3c6a7;--lilac:#e9cfa5;--paper:#fffdf7;--ink:#60483c;--gold:#d8a878}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:'DM Sans',sans-serif}button,input,textarea,select{font:inherit}.hidden{display:none!important}
+.auth-screen{min-height:100vh;display:grid;place-items:center;padding:24px;background:radial-gradient(ellipse at 50% 38%,#38283a 0,#17131a 65%)}.auth-card{width:min(100%,460px);padding:48px 46px 34px;border:1px solid #60485d;background:#211a25;box-shadow:0 25px 90px #0008;text-align:center}.flower-mark,.brand-mark{display:grid;place-items:center;border:1px solid #a67b99;color:var(--rose2);font-family:'Playfair Display',serif}.flower-mark{width:58px;height:58px;margin:0 auto 22px;border-radius:50%;font-size:27px}.eyebrow,.side-label,.tool-caption,.paper-meta,.paper-footer,.auth-foot,.topbar-label,.topbar-right,.page-counter,.drag-hint,.logout-btn,.progress-top,.progress-line+small,.day-navigation,.tool-btn,.panel-kicker,.achievement-summary{font-family:'DM Mono',monospace;letter-spacing:1.1px}.eyebrow{font-size:10px;color:#d5a9c5}.auth-card h1{font:600 39px 'Playfair Display',serif;margin:12px 0;color:#f8eaf2}.auth-subtitle{color:#bcaaba;font-size:13px}.auth-panel{text-align:left;margin-top:33px;padding-top:24px;border-top:1px solid #493749}.panel-kicker{font-size:9px;color:var(--rose);margin:0 0 8px}.auth-panel h2{font:500 25px 'Playfair Display',serif;margin:0 0 10px;color:#f4dce9}.panel-copy{font-size:13px;line-height:1.6;color:#bbaebe;margin:0 0 22px}.auth-panel label{display:block;font:10px 'DM Mono',monospace;letter-spacing:1px;color:#d6b6ca;margin:18px 0 8px}.auth-panel input{width:100%;padding:14px 13px;color:#fff4fa;background:#17131a;border:1px solid #604b60;outline:none}.auth-panel input:focus{border-color:var(--rose)}.primary-btn{width:100%;margin-top:24px;padding:15px;background:linear-gradient(110deg,#e9b4ce,#d7bde9);color:#302333;border:0;font:500 10px 'DM Mono',monospace;letter-spacing:1px;cursor:pointer}.primary-btn span{float:right}.error-message{color:#ffb9c8;font-size:12px;min-height:16px}.auth-foot{font-size:8px;color:#9e849c;margin-top:31px}
+.app-shell{min-height:100vh;display:grid;grid-template-columns:250px 1fr}.sidebar{background:#1d1720;border-right:1px solid var(--line);padding:27px 22px;display:flex;flex-direction:column;min-height:100vh}.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:#f8edf5;font:10px 'DM Mono',monospace;letter-spacing:1.4px;line-height:1.6}.brand-mark{width:42px;height:42px;border-radius:50%;font-size:22px}.side-label{font-size:9px;color:#a88da6;margin-top:42px;margin-bottom:12px}.year-select{width:100%;padding:11px;background:#2a202d;color:#f8edf5;border:1px solid #59445a}.year-progress{margin-top:24px;padding:15px;background:#281f2b;border:1px solid #443447}.progress-top{display:flex;justify-content:space-between;font-size:8px;color:#e2c6d7}.progress-line{height:3px;background:#49364a;margin:13px 0}.progress-line span{display:block;height:100%;background:linear-gradient(90deg,var(--rose),var(--lilac));width:100%}.progress-line+small{font-size:8px;color:#ad98ac}.month-label{margin-top:32px}.month-nav{display:grid;gap:4px}.month-link{display:flex;gap:13px;align-items:center;padding:9px 8px;background:none;border:0;color:#a990a7;text-align:left;font:10px 'DM Mono',monospace;cursor:pointer}.month-link span{color:#ead8e5}.month-link:hover,.month-link.active{background:#382b3c;color:#f5c8dd}.side-action,.logout-btn{width:100%;text-align:left;background:none;border:1px solid #59445a;color:#e5bfd5;padding:12px;font-size:9px;cursor:pointer;margin-top:10px}.side-action{margin-top:auto;margin-bottom:10px}.logout-btn{color:#c9aec6;margin-top:0}.main-area{min-width:0}.topbar{height:67px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 5vw}.topbar>div{display:flex;align-items:center;gap:10px}.topbar-label,.topbar-right{font-size:9px;color:#d0b9cd}.live-dot{width:6px;height:6px;border-radius:50%;background:#e5aeca}.avatar{display:grid;place-items:center;width:28px;height:28px;border:1px solid #a77f9e;border-radius:50%;font-size:10px;color:#f5c8dd}.journal-wrap{width:min(100% - 64px,980px);margin:48px auto}.date-row{display:flex;align-items:end;justify-content:space-between;margin-bottom:28px}.date-row .eyebrow{margin:0 0 10px}.date-row h1{font:500 clamp(35px,5vw,58px) 'Playfair Display',serif;margin:0;color:#f7eaf2}.date-row h1>span:last-of-type{color:var(--rose)}.date-row h1 small{font:11px 'DM Mono',monospace;color:#b89cb4;margin-left:12px}.page-counter{font-size:9px;color:#b89cb4;padding-bottom:8px}.page-counter strong{font-size:17px;color:#f4dce9;margin:0 5px}.page-counter i{font-style:normal}.toolbar{display:flex;align-items:center;gap:15px;flex-wrap:wrap;margin-bottom:13px}.tool-btn{background:none;border:1px solid #74556f;color:#f1cfe0;padding:10px 13px;font-size:9px;cursor:pointer}.sticker-control{display:flex;align-items:center;gap:5px;flex-wrap:wrap}.tool-caption{font-size:8px;color:#b99db5;margin-right:5px}.sticker-btn{min-width:28px;height:28px;padding:0 5px;background:#2a202d;border:1px solid #59445a;color:#f8e8f1;cursor:pointer}.sticker-btn:hover{background:#49364a}.drag-hint{margin-left:auto;font-size:8px;color:#a58da3}.paper{position:relative;min-height:650px;background:var(--paper);color:var(--ink);padding:38px 48px 30px;overflow:hidden;box-shadow:0 18px 55px #0005}.paper-meta{display:flex;justify-content:space-between;color:#a58b9e;font-size:8px;letter-spacing:1.4px}.daily-prompt{position:relative;z-index:1;margin:27px 0 22px;padding:15px 18px 16px;border-left:2px solid #d59ab8;background:#f4e8ee}.prompt-heading{display:flex;align-items:center;gap:8px;color:#ad7898;font:9px 'DM Mono',monospace;letter-spacing:1.2px}.daily-prompt p{margin:9px 0 0;color:#5b4357;font:italic 17px/1.55 'Playfair Display',serif}.paper-rule{height:1px;background:#ead9e3}.entry-body{position:relative;z-index:1;display:block;width:100%;min-height:420px;resize:vertical;margin-top:22px;padding:0;border:0;outline:0;background:transparent;color:#463743;font:15px/2 'DM Sans',sans-serif;white-space:pre-wrap}.entry-body::placeholder{color:#b59eae}.paper-footer{position:relative;z-index:3;display:flex;align-items:center;justify-content:space-between;border-top:1px solid #ead9e3;padding-top:17px;font-size:8px;color:#a58b9e}.save-btn{border:0;background:#60465e;color:#fff1f7;padding:12px 17px;font:9px 'DM Mono',monospace;letter-spacing:1px;cursor:pointer}.save-btn span{margin-left:13px}.canvas-items{position:absolute;inset:0;z-index:2;pointer-events:none}.placed-item{position:absolute;transform:translate(-50%,-50%);pointer-events:auto;cursor:move;user-select:none}.image-item img{display:block;width:100%;height:auto;max-height:300px;object-fit:contain;border:5px solid white;box-shadow:0 4px 13px #563b5033;pointer-events:none}.sticker-item{font-size:42px;text-align:center;color:#a85e88;text-shadow:0 1px 0 #fff8}.delete-item{position:absolute;right:-9px;top:-9px;width:20px;height:20px;border:0;border-radius:50%;background:#60465e;color:#fff;cursor:pointer;opacity:0}.placed-item:hover .delete-item{opacity:1}.resize-handle{position:absolute;right:-5px;bottom:-5px;width:13px;height:13px;background:#60465e;border:2px solid white;cursor:nwse-resize}.day-navigation{display:flex;justify-content:space-between;align-items:center;margin-top:19px;font-size:8px;color:#b99db5}.day-navigation button{background:none;border:0;color:#e3c3d7;font:inherit;letter-spacing:inherit;cursor:pointer}.day-navigation button:hover{color:#fff}
+.overlay{position:fixed;inset:0;z-index:30;background:#0d0910c9;backdrop-filter:blur(5px);display:grid;place-items:center;padding:24px}.achievement-modal{position:relative;width:min(100%,920px);max-height:86vh;overflow:auto;padding:30px 34px;background:#211a25;border:1px solid #74556f;box-shadow:0 25px 90px #0009}.modal-close{position:sticky;float:right;top:0;border:0;background:none;color:#f1d4e3;font-size:28px;cursor:pointer}.modal-heading{border-bottom:1px solid #503c52;padding-bottom:22px}.modal-heading h2{font:600 32px 'Playfair Display',serif;color:#f5dce9;margin:8px 0}.modal-heading>p:last-of-type{color:#b99db5;font-size:13px}.achievement-summary{display:flex;align-items:baseline;gap:10px;color:#b99db5;font-size:9px;margin-top:18px}.achievement-summary strong{font:600 29px 'Playfair Display',serif;color:#f1bfd5}.achievement-list{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:22px}.achievement-category{grid-column:1/-1;color:#e7b8d0;font:10px 'DM Mono',monospace;letter-spacing:1.2px;padding:13px 0 8px;border-bottom:1px solid #49364a}.achievement-card{display:flex;align-items:center;gap:13px;min-height:82px;padding:13px;background:#2a202d;border:1px solid #4b394e;opacity:.55}.achievement-card.unlocked{opacity:1;border-color:#b77c9e;background:linear-gradient(110deg,#3b293c,#302437)}.achievement-icon{display:grid;place-items:center;flex:0 0 43px;width:43px;height:43px;border:1px solid #86617e;border-radius:50%;color:#c69bb7;font:19px 'Playfair Display',serif}.achievement-card.unlocked .achievement-icon{color:#f2c6dc;border-color:#e0a8c4;box-shadow:0 0 15px #e0a8c422}.achievement-info{min-width:0;flex:1}.achievement-info strong{display:block;color:#f0d9e5;font:600 14px 'Playfair Display',serif}.achievement-info small{display:block;color:#b99fb4;font-size:11px;line-height:1.4;margin-top:4px}.achievement-status{align-self:flex-start;color:#a88da6;font:8px 'DM Mono',monospace}.achievement-card.unlocked .achievement-status{color:#f0bad3}.toast{position:fixed;z-index:50;right:24px;bottom:24px;max-width:340px;padding:15px 19px;background:#f1d8e5;color:#4a3447;box-shadow:0 10px 35px #0006;font:12px 'DM Sans',sans-serif}.toast strong{font-family:'Playfair Display',serif;font-size:16px;display:block;margin-bottom:3px}
+@media(max-width:850px){.app-shell{grid-template-columns:1fr}.sidebar{min-height:auto;padding:15px 20px;border-right:0;border-bottom:1px solid var(--line)}.brand{margin-bottom:12px}.sidebar>.side-label,.year-progress,.month-label,.month-nav{display:none}.year-select{max-width:140px}.side-action,.logout-btn{position:absolute;right:20px;top:17px;width:160px;padding:9px}.logout-btn{top:51px}.side-action{right:190px}.journal-wrap{width:calc(100% - 32px);margin:35px auto}.paper{padding:27px 23px;min-height:600px}.topbar{padding:0 18px}.topbar-right{font-size:8px}.achievement-list{grid-template-columns:1fr}}
+@media(max-width:480px){.auth-card{padding:40px 25px}.date-row h1{font-size:35px}.toolbar{gap:8px}.paper-meta{font-size:7px}.daily-prompt p{font-size:15px}.day-navigation span{display:none}.side-action{right:185px;width:145px;font-size:8px}.logout-btn{width:150px}}
+
+
+/* Warm sunshine edition — soft butter yellow, peach and cream */
+body{background:#fff4df;color:#654b3d}
+.auth-screen{background:radial-gradient(ellipse at 50% 38%,#ffe6c9 0,#fff4df 68%)}
+.auth-card{background:#fffaf0;border:1px solid #e8cba9;box-shadow:0 22px 65px #9b6a3b1c}
+.flower-mark,.brand-mark{border-color:#e0ad83;color:#d78e6e}
+.eyebrow{color:#bd8065}
+.auth-card h1{color:#795543}
+.auth-subtitle{color:#a17d67}
+.auth-panel{border-top-color:#efddc6}
+.panel-kicker{color:#c98768}
+.auth-panel h2{color:#8b624b}
+.panel-copy{color:#a08370}
+.auth-panel label{color:#a9785e}
+.auth-panel input{color:#624a3c;background:#fffdf8;border-color:#e8cfb3}
+.auth-panel input:focus{border-color:#dc9c79}
+.primary-btn{background:linear-gradient(110deg,#f5c9a8,#f6dfa5);color:#674b3a}
+.error-message{color:#bd5e54}
+.auth-foot{color:#b48d72}
+.sidebar{background:#fff8eb;border-right-color:#ead8bf}
+.brand{color:#765642}
+.side-label{color:#b18a6e}
+.year-select{background:#fffdf7;color:#765642;border-color:#e8cfb3}
+.year-progress{background:#fff3df;border-color:#ecd8bc}
+.progress-top{color:#a4775c}
+.progress-line{background:#f0dfc9}
+.progress-line span{background:linear-gradient(90deg,#e9a17f,#f0d18d)}
+.progress-line+small{color:#a78b73}
+.month-link{color:#ae927a}
+.month-link span{color:#765b49}
+.month-link:hover,.month-link.active{background:#fbe6d4;color:#a8664c}
+.side-action,.password-action,.logout-btn{border-color:#e7cdb0;color:#a76e54;background:#fff5e8}
+.logout-btn{color:#a17a61}
+.topbar{border-bottom-color:#ead8bf}
+.topbar-label,.topbar-right{color:#a17d66}
+.live-dot{background:#e6a17e}
+.avatar{border-color:#dfa887;color:#a76c52}
+.date-row h1{color:#795743}
+.date-row h1>span:last-of-type{color:#d89572}
+.date-row h1 small{color:#b08c72}
+.page-counter{color:#a9856d}
+.page-counter strong{color:#865e48}
+.tool-btn{border-color:#e0b998;color:#a86f54}
+.tool-caption{color:#ac8a70}
+.sticker-btn{background:#fff5e8;border-color:#e8cfb3;color:#a86f54}
+.sticker-btn:hover{background:#fbe3ce}
+.drag-hint{color:#ad927a}
+.paper{background:#fffdf7;color:#60483c;box-shadow:0 18px 55px #a77d4b18}
+.paper-meta{color:#b18d75}
+.daily-prompt{border-left-color:#e5a17e;background:#fff0df}
+.prompt-heading{color:#bd8065}
+.daily-prompt p{color:#76513f}
+.paper-rule,.paper-footer{border-color:#f0dfcc}
+.entry-body{color:#60483c}
+.entry-body::placeholder{color:#c1a995}
+.paper-footer{color:#b18d75}
+.save-btn{background:#d98f70;color:#fffaf4}
+.sticker-item{color:#d58a78}
+.day-navigation{color:#ae927a}
+.day-navigation button{color:#b5795f}
+.overlay{background:#765b4b66}
+.achievement-modal,.password-modal{background:#fff9ef;border-color:#e4c5a4;box-shadow:0 25px 90px #78573a33}
+.modal-close{color:#a86f54}
+.modal-heading{border-bottom-color:#ecd9c1}
+.modal-heading h2,.password-modal h2{color:#865d48}
+.modal-heading>p:last-of-type,.password-help{color:#a1816b}
+.achievement-summary{color:#a1816b}
+.achievement-summary strong{color:#d68d6d}
+.achievement-category{color:#b77b5e;border-bottom-color:#ecd9c1}
+.achievement-card{background:#fff4e5;border-color:#ead7bf}
+.achievement-card.unlocked{border-color:#e4ae88;background:linear-gradient(110deg,#ffefd9,#fff4e9)}
+.achievement-icon{border-color:#dfb18e;color:#c18a6b}
+.achievement-card.unlocked .achievement-icon{color:#c8795d;border-color:#d99270;box-shadow:0 0 15px #d9927022}
+.achievement-info strong{color:#76513f}
+.achievement-info small{color:#a1816b}
+.achievement-status{color:#b59a83}
+.achievement-card.unlocked .achievement-status{color:#c27c5e}
+.toast{background:#f4d7b9;color:#714d3b;box-shadow:0 10px 35px #8b674033}
+.password-modal{position:relative;width:min(100%,480px);padding:34px 38px;border:1px solid #e4c5a4}
+.password-modal h2{font:600 29px 'Playfair Display',serif;margin:8px 0}
+.password-help{font-size:13px;line-height:1.6}
+.password-modal label{display:block;font:10px 'DM Mono',monospace;letter-spacing:1px;color:#a9785e;margin:17px 0 8px}
+.password-modal input{width:100%;padding:13px;color:#624a3c;background:#fffdf8;border:1px solid #e8cfb3;outline:none}
+.password-modal input:focus{border-color:#dc9c79}
+.password-action{width:100%;text-align:left;padding:12px;font:9px 'DM Mono',monospace;letter-spacing:1px;cursor:pointer;margin:0 0 10px}
+@media(max-width:850px){.password-action{position:absolute;right:20px;top:85px;width:160px;padding:9px}.side-action{right:190px}}
+@media(max-width:480px){.password-action{right:185px;width:145px;font-size:8px}}
+
+/* Readability pass: larger everyday text and controls */
+.auth-subtitle,.panel-copy,.password-help{font-size:16px}
+.auth-panel input,.password-modal input{font-size:17px;padding:16px}
+.auth-panel label,.password-modal label{font-size:12px}
+.primary-btn{font-size:13px;padding:17px}
+.side-label{font-size:11px}
+.year-select{font-size:16px;padding:13px}
+.month-link{font-size:13px;padding:11px 9px}
+.progress-top{font-size:10px}
+.progress-line+small{font-size:11px}
+.topbar-label,.topbar-right{font-size:11px}
+.date-row .eyebrow{font-size:12px}
+.date-row h1{font-size:clamp(42px,5.5vw,66px)}
+.page-counter{font-size:11px}
+.page-counter strong{font-size:21px}
+.tool-btn{font-size:11px;padding:12px 15px}
+.tool-caption{font-size:10px}
+.sticker-btn{min-width:34px;height:34px;font-size:17px}
+.drag-hint{font-size:10px}
+.paper-meta{font-size:10px}
+.prompt-heading{font-size:11px}
+.daily-prompt p{font-size:20px;line-height:1.6}
+.entry-body{font-size:18px;line-height:2}
+.paper-footer{font-size:10px}
+.save-btn{font-size:11px;padding:14px 19px}
+.day-navigation{font-size:10px}
+.day-navigation button{font-size:10px}
+.achievement-info strong{font-size:17px}
+.achievement-info small{font-size:13px}
+.achievement-status{font-size:10px}
+.achievement-category{font-size:12px}
+.achievement-summary{font-size:11px}
