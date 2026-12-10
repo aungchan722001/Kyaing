@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rosie's Journal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <section id="authScreen" class="auth-screen">
+    <div class="auth-card">
+      <div class="flower-mark">✿</div>
+      <p class="eyebrow">A LITTLE SPACE THAT IS YOURS</p>
+      <h1>Rosie's Journal</h1>
+      <p class="auth-subtitle">Collect your days, thoughts and little moments.</p>
+
+      <div id="setupPanel" class="auth-panel hidden">
+        <p class="panel-kicker">WELCOME, ROSIE</p>
+        <h2>Create your password</h2>
+        <p class="panel-copy">This is your first visit. Choose a password only you know. You'll use it whenever you come back.</p>
+        <form id="setupForm">
+          <label for="newPassword">CREATE PASSWORD</label>
+          <div class="password-input-wrap"><button class="password-eye" type="button" data-password-target="newPassword" aria-label="Show password" title="Show password">👁</button></div><input id="newPassword" type="password" minlength="6" autocomplete="new-password" placeholder="At least 6 characters" required>
+          <label for="confirmPassword">CONFIRM PASSWORD</label>
+          <div class="password-input-wrap"><button class="password-eye" type="button" data-password-target="confirmPassword" aria-label="Show password" title="Show password">👁</button></div><input id="confirmPassword" type="password" minlength="6" autocomplete="new-password" placeholder="Type it again" required>
+          <button class="primary-btn" type="submit">SAVE MY PASSWORD <span>♡</span></button>
+          <p id="setupError" class="error-message" aria-live="polite"></p>
+        </form>
+      </div>
+
+      <div id="loginPanel" class="auth-panel hidden">
+        <p class="panel-kicker">WELCOME BACK</p>
+        <h2>Hello again, Rosie</h2>
+        <form id="loginForm">
+          <label for="loginPassword">YOUR PASSWORD</label>
+          <div class="password-input-wrap"><button class="password-eye" type="button" data-password-target="loginPassword" aria-label="Show password" title="Show password">👁</button></div><input id="loginPassword" type="password" autocomplete="current-password" placeholder="Enter your password" required>
+          <button class="primary-btn" type="submit">OPEN MY JOURNAL <span>♡</span></button>
+          <p id="loginError" class="error-message" aria-live="polite"></p>
+        </form>
+      </div>
+      <div class="auth-foot">PRIVATE LITTLE CORNER · MADE FOR ROSIE</div>
+    </div>
+  </section>
+
+  <div id="app" class="app-shell hidden">
+    <aside class="sidebar">
+      <a class="brand" href="#" id="brandHome"><span class="brand-mark">✿</span><span>ROSIE'S<br>JOURNAL</span></a>
+      <div class="side-label">MY LITTLE ARCHIVE</div>
+      <label class="side-label" for="yearSelect">YEAR</label>
+      <select id="yearSelect" class="year-select"></select>
+      <div class="year-progress">
+        <div class="progress-top"><span id="archiveYear">2027 ARCHIVE</span><span id="daysCount">365 DAYS</span></div>
+        <div class="progress-line"><span></span></div>
+        <small>Every day holds a little story.</small>
+      </div>
+      <div class="side-label month-label">MONTHS</div>
+      <nav id="monthNav" class="month-nav"></nav>
+      <button id="achievementsBtn" class="side-action">✧ &nbsp; MY ACHIEVEMENTS</button>
+      <button id="passwordBtn" class="password-action">♡ &nbsp; CHANGE PASSWORD</button>
+      <button id="logoutBtn" class="logout-btn">♡ &nbsp; LOCK MY JOURNAL</button>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <div><span class="live-dot"></span><span class="topbar-label">ROSIE'S PERSONAL ARCHIVE / <span id="topYear">2027</span></span></div>
+        <div class="topbar-right">ROSIE KYAING <span class="avatar">R</span></div>
+      </header>
+      <section class="journal-wrap">
+        <div class="date-row">
+          <div>
+            <p class="eyebrow" id="weekdayLabel">A LITTLE DAILY REFLECTION</p>
+            <h1><span id="monthName">January</span> <span id="dayNumber">01</span><small id="yearLabel">2027</small></h1>
+          </div>
+          <div class="page-counter">DAY <strong id="dayOfYear">001</strong><i id="totalDays">/ 365</i></div>
+        </div>
+
+        <div class="toolbar">
+          <button id="addImageBtn" class="tool-btn">＋ ADD A PHOTO</button>
+          <input type="file" id="imageInput" accept="image/png,image/jpeg,image/gif,image/webp" hidden>
+          <div class="sticker-control">
+            <span class="tool-caption">LITTLE DECORATIONS</span>
+            <button class="sticker-btn" data-sticker="♡">♡</button>
+            <button class="sticker-btn" data-sticker="✿">✿</button>
+            <button class="sticker-btn" data-sticker="୨୧">୨୧</button>
+            <button class="sticker-btn" data-sticker="☆">☆</button>
+            <button class="sticker-btn" data-sticker="☁">☁</button>
+            <button class="sticker-btn" data-sticker="🦋">🦋</button>
+            <button class="sticker-btn" data-sticker="🌷">🌷</button>
+            <button class="sticker-btn" data-sticker="☀">☀</button>
+            <button class="sticker-btn" data-sticker="🍓">🍓</button>
+            <button class="sticker-btn" data-sticker="🎀">🎀</button>
+          </div>
+          <span class="drag-hint">MOVE DECORATIONS AROUND</span>
+        </div>
+
+        <article class="paper" id="paper">
+          <div class="paper-meta"><span>DEAR DIARY</span><span id="pageNumber">NO. 001 — 2027</span></div>
+          <section class="daily-prompt">
+            <div class="prompt-heading"><span>✿</span> TODAY'S LITTLE REFLECTION</div>
+            <p id="dailyPrompt">What is one thing your heart needs today?</p>
+          </section>
+          <div class="paper-rule"></div>
+          <textarea id="entryBody" class="entry-body" placeholder="Dear diary... write whatever is on your mind. This space is yours."></textarea>
+          <div class="paper-footer"><span>WITH LOVE, ROSIE.</span><button id="saveBtn" class="save-btn">SAVE MY PAGE <span>♡</span></button></div>
+          <div id="canvasItems" class="canvas-items"></div>
+        </article>
+        <div class="day-navigation">
+          <button id="prevDay">← PREVIOUS DAY</button>
+          <span id="saveStatus">A LITTLE STORY, EVERY DAY.</span>
+          <button id="nextDay">NEXT DAY →</button>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <div id="achievementOverlay" class="overlay hidden">
+    <section class="achievement-modal">
+      <button id="closeAchievements" class="modal-close">×</button>
+      <div class="modal-heading">
+        <p class="eyebrow">LITTLE MOMENTS ADD UP</p>
+        <h2>Rosie's Keepsakes</h2>
+        <p>Your memories, milestones and little victories.</p>
+        <div class="achievement-summary"><strong id="unlockedCount">0</strong><span> / <span id="totalAchievements">0</span> ACHIEVEMENTS UNLOCKED</span></div>
+      </div>
+      <div id="achievementList" class="achievement-list"></div>
+    </section>
+  </div>
+  <div id="passwordOverlay" class="overlay hidden">
+    <section class="password-modal">
+      <button id="closePassword" class="modal-close">×</button>
+      <p class="eyebrow">A LITTLE ACCOUNT CARE</p>
+      <h2>Change your password</h2>
+      <p class="password-help">Enter your current password, then choose a new one. Your journal entries will stay right where they are.</p>
+      <form id="changePasswordForm">
+        <label for="currentPassword">CURRENT PASSWORD</label>
+        <div class="password-input-wrap"><button class="password-eye" type="button" data-password-target="currentPassword" aria-label="Show password" title="Show password">👁</button></div><input id="currentPassword" type="password" autocomplete="current-password" required>
+        <label for="replacementPassword">NEW PASSWORD</label>
+        <div class="password-input-wrap"><button class="password-eye" type="button" data-password-target="replacementPassword" aria-label="Show password" title="Show password">👁</button></div><input id="replacementPassword" type="password" minlength="6" autocomplete="new-password" placeholder="At least 6 characters" required>
+        <label for="confirmReplacement">CONFIRM NEW PASSWORD</label>
+        <div class="password-input-wrap"><button class="password-eye" type="button" data-password-target="confirmReplacement" aria-label="Show password" title="Show password">👁</button></div><input id="confirmReplacement" type="password" minlength="6" autocomplete="new-password" required>
+        <button class="primary-btn" type="submit">UPDATE PASSWORD <span>♡</span></button>
+        <p id="passwordError" class="error-message" aria-live="polite"></p>
+      </form>
+    </section>
+  </div>
+  <div id="toast" class="toast hidden"></div>
+  <script src="script.js"></script>
+</body>
+</html>
